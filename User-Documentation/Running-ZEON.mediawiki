@@ -292,7 +292,7 @@ These commands are accurate as of ZEON Core version '''v3.0.6'''.
 
 Many of the boolean options can also be set to off by specifying them with a "no" prefix: e.g. -nodnseed.
 
-==Pivx.conf Configuration File==
+==zeon.conf Configuration File==
 All command-line options (except for -conf) may be specified in a configuration file, and all configuration file options may also be specified on the command line. Command-line options override values set in the configuration file.
 
 The configuration file is a list of setting=value pairs, one per line, with optional comments starting with the '#' character.
@@ -318,7 +318,7 @@ An empty configuration file is automatically created on first run. By default, Z
 
 Note: if running ZEON in testnet mode, the sub-folder "testnet4" will be appended to the data directory automatically.
 
-==Sample Pivx.conf==
+==Sample zeon.conf==
 
 See https://github.com/zeon-project/zeon/blob/master/contrib/debian/examples/zeon.conf for an up-to-date sample.
 

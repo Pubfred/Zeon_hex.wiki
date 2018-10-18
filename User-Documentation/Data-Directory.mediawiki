@@ -52,7 +52,7 @@ An overview of these is in [https://github.com/zeon-project/zeon/blob/master/doc
 * .lock
 ** ZEON data directory lock file
 * zeon.conf [optional]
-**Contains [[Running-ZEON#Pivxconf_Configuration_File|configuration options]].
+**Contains [[Running-ZEON#zeonconf_Configuration_File|configuration options]].
 * __db.''xxx''
 **Used by BDB
 * db.log
