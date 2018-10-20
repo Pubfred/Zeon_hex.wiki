@@ -7,8 +7,8 @@ Requirements for ZEON masternode:
 
 1,000/3,000/5,000 ZEON
 
-![Screenshot](Masternode_reward.png)
 
+![Masternode reward](https://github.com/Pubfred/Zeon_hex/blob/master/Masternode_reward.png)
 
 
 A main PC – it will run the control wallet, hold your ZEON and can be turned on and off without affecting the masternode.
