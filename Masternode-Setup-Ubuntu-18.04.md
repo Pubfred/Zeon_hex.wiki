@@ -48,6 +48,7 @@ Find masternode.conf (OR just push “Open Masternode Configuration File” item
 <Name of Masternode><space><VPS IP address>:1945<space><The result of Step 1><space><The result of Step 4><space><The number after the long line in Step 4>
 
 Example: 
+
 MN1 31.14.135.27:32222 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
 
 Configure your VPS
@@ -90,17 +91,29 @@ vi zeon.conf
 then press i to go into insert mode and make the config look like this:
 
 rpcuser=username
+
 rpcpassword=password
+
 rpcallowip=127.0.0.1
+
 server=1
+
 daemon=1
+
 logtimestamps=1
+
 maxconnections=256
-masternodeaddr=your unique public ip address
-bind=your unique public ip address:32222
+
+masternodeaddr=your unique public ip address:32222
+
+bind=your unique public ip address
+
 masternode=1
+
 externalip=your unique public ip address
+
 masternodeprivkey=Result of Step 1
+
 
 Make sure to replace rpcuser and rpcpassword with your own.
 
@@ -114,9 +127,9 @@ Start your masternode
 
 11) Now, you need to finally start these things in this order
 – Start the daemon client on the VPS. First go back to your installed wallet directory,
-cd ~/XDNA
+cd ~/ZEON
 and then start the wallet using
-./xdnad
+./zeond
 
 – From the Control wallet debug console (on main PC)
 startmasternode alias false <mymnalias>
@@ -141,16 +154,18 @@ The following should appear:
 
 ./xdna-cli masternode status
 
+
 You should see something like:
 
 {
 “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
 “outputidx” : 0,
-“netaddr” : “45.11.111.111:1945”,
-“addr” : “Xn6fujc45645645445645R7TiCwexx1LA1”,
+“netaddr” : “45.11.111.111:32222”,
+“addr” : “Zn6fujc45645645445645R7TiCwexx1LA1”,
 “status” : 4,
 “message” : “Masternode succfully started”
 }
+
 
 Congratulations! You have successfully created your masternode!
 
