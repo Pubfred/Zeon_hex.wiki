@@ -45,7 +45,9 @@ or Linux
 ~
 Find masternode.conf (OR just push “Open Masternode Configuration File” item in Tools menu) and add the following line to it:
 
-<Name of Masternode><space><VPS IP address>:1945<space><The result of Step 1><space><The result of Step 4><space><The number after the long line in Step 4>
+
+<Name of Masternode><space><VPS IP address>:32222<space><The result of Step 1><space><The result of Step 4><space>
+<The number after the long line in Step 4>
 
 Example: 
 
