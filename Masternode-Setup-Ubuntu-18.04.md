@@ -1,10 +1,14 @@
 Manual MN Setup Guide
 
-This guide is for a single masternode on a Ubuntu 16.04 64-bit server (VPS) running headless and will be controlled from the wallet on your local computer. The wallet on the the VPS will be referred to as the Remote wallet.
+This guide is for a single masternode on a Ubuntu 18.04 64-bit server (VPS) running headless and will be controlled from the wallet on your local computer. 
+The wallet on the the VPS will be referred to as the Remote wallet.
 
 Requirements for ZEON masternode:
 
 1,000/3,000/5,000 ZEON
+
+![Screenshot](Masternode_reward.png)
+
 
 
 A main PC – it will run the control wallet, hold your ZEON and can be turned on and off without affecting the masternode.
@@ -17,14 +21,20 @@ Follow this steps.
 
 Configure your local PC
 
-1) Using the control wallet, enter the debug console (Tools > Debug console) and type the following command:
+1) Using the control wallet, enter the debug console (Tools > Debug console) 
+and type the following command:
+
 masternode genkey
 
 2) Using the control wallet still, enter the following command:
+
 getaccountaddress MN1 (or use Recieve tab)
 
-3) Still in the control wallet, send 1,000/3,000/5,000 XDNA to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 1,000/3,000/5,000 XDNA. No less, no more.)
-Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you, if you send your XDNA to an incorrect address.
+3) Still in the control wallet, send 1,000/3,000/5,000 ZEON to the address you generated in step 2 
+(Be 100% sure that you entered the address correctly. 
+You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 1,000/3,000/5,000 ZEON. No less, no more.)
+Be absolutely 100% sure that this is copied correctly. 
+And then check it again. We cannot help you, if you send your ZEON to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
 masternode outputs
@@ -37,7 +47,8 @@ Find masternode.conf (OR just push “Open Masternode Configuration File” item
 
 <Name of Masternode><space><VPS IP address>:1945<space><The result of Step 1><space><The result of Step 4><space><The number after the long line in Step 4>
 
-Example: MN1 31.14.135.27:1945 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
+Example: 
+MN1 31.14.135.27:32222 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
 
 Configure your VPS
 
