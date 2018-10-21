@@ -12,3 +12,9 @@ Here you can see current status of ZEON Network
 
 ### Status 21 October 5 PM
 ![Status 3](https://github.com/Pubfred/Zeon_hex/blob/master/png/Status_21_10_17h.png)
+
+
+### Status 21 October 8.5 PM 
+![Status 4](https://github.com/Pubfred/Zeon_hex/blob/master/png/Status_21_10_20h30.png)
+
+
