@@ -114,9 +114,7 @@ To check if you masternode is really running, follow the steps in #5 of the mast
 
 ### FAQ 8: How much ZEON will I get for running a masternode?
 
-At the moment, there are about 100 masternodes. Block time is 1 minute, so you will recieve 1 masternode payout (0.5 ZEON) every 100 minutes. That's 7.2 ZEON per day or 2628 ZEON per year.
 
-As an indication: with a ZEON price of 0.0002 BTC and a Bitcoin price of $ 2000, this would be about $ 1050 per year.
 
 ### FAQ 9: Can I run multiple masternodes on one server?
 
