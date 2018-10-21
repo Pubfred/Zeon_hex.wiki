@@ -1,6 +1,5 @@
 Solo Mining requirements:
 
-
 1 Ensure the network hashrate is low to solo mine
 2 Grab the QT wallet
 3 Create a config file, config the RPC port, ensure the server is setup and allows the IP address of your hardware.
@@ -36,6 +35,28 @@ server=1
 listen=1
 
 daemon=1
+
+4. Here we’ve used z-enemy.exe as an example. Download the mining software that supports solo mining and configure it appropriately.
+
+NVIDIA -
+z-enemy.exe -a hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD -f 2
+
+AMD -
+
+sgminer.exe -k hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD -I 18
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
