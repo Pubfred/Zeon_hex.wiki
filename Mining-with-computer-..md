@@ -41,7 +41,16 @@ Windows
 ![setgenerate](https://github.com/Pubfred/Zeon_hex/blob/master/doc/setgenerate.png)
 
 
+setgenerate generate ( genproclimit )
 
+Set 'generate' true or false to turn generation on or off.
+Generation is limited to 'genproclimit' processors, -1 is unlimited.
+See the getgenerate call for the current setting.
+
+Arguments:
+1. generate         (boolean, required) Set to true to turn on generation, false to turn off.
+2. genproclimit     (numeric, optional) Set the processor limit for when generation is on. Can be -1 for unlimited.
+                    Note: in -regtest mode, genproclimit controls how many blocks are generated immediately.
 
 
 
