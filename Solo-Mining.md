@@ -53,7 +53,8 @@ that has been announced just a few days ago .
 The working principle of HEX is calculating the block hash with a pseudo-random sequence of 16 different algorithms (kernels): BLAKE / BMW / GROESTL / JH / KECCAK / SKEIN / LUFFA / CUBEHASH / SHAVITE / SIMD / ECHO / HAMSI / FUGUE / SHABAL / WHIRLPOOL / SHA2. The latest public release of z-enemy-1.15a has a fix for the difficulty and allows you to use maximum intensity of up to 25 in order to further increase the performance of HEX with another +7% to +15% if your GPUs can handle the extra load properly. If you are looking for new coins using new mining algorithms, then ZEON and HEX might be an interesting choice for you,
 
 
-Windows Downloads:
+# Windows Downloads:
+
 – Download z-enemy 1.15a Windows CUDA 9.1 32-bit
 https://mega.nz/#!xC40GYLI!C_HL0DE3XSj_KfQcdmVtbdzjpMpoLEcnM9X8jdNVkZ8
 
