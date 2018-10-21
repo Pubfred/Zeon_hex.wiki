@@ -24,11 +24,17 @@ Solo mining on same machine as wallet
    C:\Users\Propriétaire\AppData\Roaming\ZEON\zeon.conf       
 
 rpcuser=USERNAME
+
 rpcpassword=PASSWORD
+
 rpcallowip=127.0.0.1
+
 rpcport=21944
+
 server=1
+
 listen=1
+
 daemon=1
 
 
