@@ -38,6 +38,8 @@ Using json rpc
 Windows 
 
 
+![Masternode reward](https://github.com/Pubfred/Zeon_hex/blob/master/Masternode_reward.png)
+
 
 
 
