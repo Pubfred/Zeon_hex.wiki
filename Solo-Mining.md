@@ -56,16 +56,20 @@ The working principle of HEX is calculating the block hash with a pseudo-random 
 Windows Downloads:
 – Download z-enemy 1.15a Windows CUDA 9.1 32-bit
 https://mega.nz/#!xC40GYLI!C_HL0DE3XSj_KfQcdmVtbdzjpMpoLEcnM9X8jdNVkZ8
+
 – Download z-enemy 1.15a Windows CUDA 9.1 64-bit
 https://mega.nz/#!5GgiGKST!-f2MQ4xJ16Kp4H6P4tOf7vTz0Sh4nWdnwxy_cSJjrQ8
+
 – Download z-enemy 1.15a Windows CUDA 9.2 32-bit
 https://mega.nz/#!VH52HIjL!L4BtWL8oKCDunpOTAJTSIkjY0ZNLhtKCAoL1QNQmvZ4
+
 – Download z-enemy 1.15a Windows CUDA 9.2 64-bit
 https://mega.nz/#!NOpWnCIK!ivwEX5zW6NzyBVp5TVPU0imSHUqZFl2kSKxli0OA1fs
 
 Linux Download (HiveOS & Ubuntu):
 – Download z-enemy 1.15a Linux CUDA 9.1
 https://mega.nz/#!1LokFI7A!0_wuZAwH3AEK6t_kTb6Er1cpjBi3oXjrqsKZmgSTi0A
+
 – Download z-enemy 1.15a Linux CUDA 9.2
 https://mega.nz/#!JGhWGATC!OhjXzrgYr57zOmZ_brs8yzHuz9UyFGGLvtTEalrk7Ak
 
