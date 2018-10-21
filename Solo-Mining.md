@@ -44,6 +44,7 @@ daemon=1
 4. Here we’ve used z-enemy.exe as an example. Download the mining software that supports solo mining and configure it appropriately.
 
 ## NVIDIA -
+
 z-enemy.exe -a hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD -f 2
 
 New Faster z-enemy 1.15a Nvidia GPU Miner With HEX Support
@@ -81,8 +82,8 @@ https://mega.nz/#!JGhWGATC!OhjXzrgYr57zOmZ_brs8yzHuz9UyFGGLvtTEalrk7Ak
 sgminer.exe -k hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD -I 18
 
 
-https://github.com/XDNA-Core/sgminer-hex/releases
-
+https://github.com/Pubfred/sgminer-hex/archive/v0.4.zip
+https://github.com/Pubfred/sgminer-hex/archive/v0.4.tar.gz
 
 
 
