@@ -4,9 +4,9 @@
 
 https://hashpool.eu/site/mining
 
--o stratum+tcp://pool.hashpool.eu:2411  -u <WALLET_ADDRESS> [-p <OPTIONS>]
+-o stratum+tcp://pool.hashpool.eu:2411  -u <WALLET_ADDRESS> [-p c=ZEON ]
 
--p c=ZEON 
+
 
 ## Example : 
 
