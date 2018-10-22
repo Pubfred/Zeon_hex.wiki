@@ -28,6 +28,8 @@ Pool features:
 
 https://www.pickaxe.pro/site/mining
 
+## Example : 
+
 ccminer -a hex -o stratum+tcp://zeon.pickaxe.pro:3650  -u ZZ2PXXnHwLzruR2t1LLnV3nSExkun5Qjve -p c=ZEON 
 
 Payouts are made automatically every 2 hours for all balances above 0.1.
