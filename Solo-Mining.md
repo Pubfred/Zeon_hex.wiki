@@ -45,7 +45,7 @@ daemon=1
 
 ## NVIDIA -
 
-z-enemy.exe -a hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD -f 2
+z-enemy.exe -a hex -o http://127.0.0.1:21944 -u USERNAME -p PASSWORD --coinbase-addr=[wallet address] -f 2
 
 New Faster z-enemy 1.15a Nvidia GPU Miner With HEX Support
 The new z-enemy 1.15 has also added support for the new HEX mining algorithm 
