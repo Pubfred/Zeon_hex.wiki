@@ -28,6 +28,9 @@ Pool features:
 
 https://www.pickaxe.pro/site/mining
 
+-o stratum+tcp://zeon.pickaxe.pro:3650  -u <WALLET_ADDRESS> [-p c=ZEON ]
+
+
 ## Example : 
 
 ccminer -a hex -o stratum+tcp://zeon.pickaxe.pro:3650  -u ZZ2PXXnHwLzruR2t1LLnV3nSExkun5Qjve -p c=ZEON 
