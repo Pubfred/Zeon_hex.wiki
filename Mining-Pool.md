@@ -13,6 +13,17 @@ https://hashpool.eu/site/mining
 ccminer -a hex -o stratum+tcp://pool.hashpool.eu:2411  -u ZZ2PXXnHwLzruR2t1LLnV3nSExkun5Qjve -p c=ZEON 
 
 
+
+Welcome to Hashpool!
+We are a YIIMP system based pool with friendly staff, ready to help you.
+Pool features:
+ No registration is required
+ We do payouts in the currency you mine
+ Blocks are distributed proportionally among valid submitted shares.
+ Payouts are made automatically every 1 hours for all balances above 0.001, or 0.0001 on Sunday.
+
+
+
 ### pickaxe.pro
 
 https://www.pickaxe.pro/site/mining
