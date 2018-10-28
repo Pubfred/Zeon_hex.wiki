@@ -155,7 +155,7 @@ The following should appear:
 
 12)Use the following command to check status:
 
-./xdna-cli masternode status
+./zeon-cli masternode status
 
 
 You should see something like:
