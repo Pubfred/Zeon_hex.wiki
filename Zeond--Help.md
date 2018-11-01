@@ -35,7 +35,7 @@ Usage:
   -daemon
        Run in the background as a daemon and accept commands
 
-  -datadir=<dir>
+  -datadir=dir
        Specify data directory
 
   -dbcache=<n>
