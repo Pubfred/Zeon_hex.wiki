@@ -4,7 +4,7 @@ ZEON Core Daemon version -dirty
 Usage:
   zeond [options]                     Start ZEON Core Daemon
 
-Options:
+### Options:
 
   -?
        This help message
@@ -68,7 +68,7 @@ Options:
   -forcestart
        Attempt to force blockchain corruption recovery on startup
 
-Connection options:
+### Connection options:
 
   -addnode=<ip>
        Add a node to connect to and attempt to keep the connection open
@@ -151,7 +151,7 @@ Connection options:
        their transactions are always relayed, even if they are already in the
        mempool, useful e.g. for a gateway
 
-Wallet options:
+### Wallet options:
 
   -createwalletbackups=<n>
        Number of automatic wallet backups (default: 10)
@@ -200,7 +200,7 @@ Wallet options:
        blockchain through -rescan on startup (1 = keep tx meta data e.g.
        account owner and payment request information, 2 = drop tx meta data)
 
-ZeroMQ notification options:
+### ZeroMQ notification options:
 
   -zmqpubhashblock=<address>
        Enable publish hash block in <address>
@@ -220,7 +220,7 @@ ZeroMQ notification options:
   -zmqpubrawtxlock=<address>
        Enable publish raw transaction (locked via SwiftX) in <address>
 
-Debugging/Testing options:
+### Debugging/Testing options:
 
   -debug=<category>
        Output debugging information (default: 0, supplying <category> is
@@ -262,7 +262,7 @@ Debugging/Testing options:
        Disable all ZEON specific functionality (Masternodes, Obfuscation,
        SwiftX) (0-1, default: 0)
 
-Staking options:
+### Staking options:
 
   -staking=<n>
        Enable staking functionality (0-1, default: 1)
@@ -272,7 +272,7 @@ Staking options:
        0)
 
 
-Masternode options:
+### Masternode options:
 
   -masternode=<n>
        Enable the client to act as a masternode (0-1, default: 0)
@@ -290,7 +290,7 @@ Masternode options:
        Set external address:port to get to this masternode (example:
        128.127.106.235:32222)
 
-Obfuscation options:
+### Obfuscation options:
 
   -enableobfuscation=<n>
        Enable use of automated obfuscation for funds stored in this wallet
@@ -307,7 +307,7 @@ Obfuscation options:
        continual basis (0-100, default: 0, 1=very frequent, high fees, 100=very
        infrequent, low fees)
 
-SwiftX options:
+### SwiftX options:
 
   -enableswifttx=<n>
        Enable SwiftX, show confirmations for locked transactions (bool,
@@ -317,7 +317,7 @@ SwiftX options:
        Show N confirmations for a succfully locked transaction (0-9999,
        default: 5)
 
-Node relay options:
+### Node relay options:
 
   -datacarrier
        Relay and mine data carrier transactions (default: 1)
@@ -326,7 +326,7 @@ Node relay options:
        Maximum size of data in data carrier transactions we relay and mine
        (default: 83)
 
-Block creation options:
+### Block creation options:
 
   -blockminsize=<n>
        Set minimum block size in bytes (default: 0)
@@ -338,7 +338,7 @@ Block creation options:
        Set maximum size of high-priority/low-fee transactions in bytes
        (default: 50000)
 
-RPC server options:
+### RPC server options:
 
   -server
        Accept command line and JSON-RPC commands
@@ -373,7 +373,7 @@ RPC server options:
   -rpckeepalive
        RPC support for HTTP persistent connections (default: 1)
 
-RPC SSL options: (see the Bitcoin Wiki for SSL setup instructions)
+### RPC SSL options: (see the Bitcoin Wiki for SSL setup instructions)
 
   -rpcssl
        Use OpenSSL (https) for JSON-RPC connections
