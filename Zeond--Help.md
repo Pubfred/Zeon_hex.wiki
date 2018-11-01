@@ -130,7 +130,7 @@ Connection options:
        1)
 
   -port=<port>
-       Listen for connections on <port> (default: 41112 or testnet: 51112)
+       Listen for connections on <port> (default: 32222 )
 
   -proxy=<ip:port>
        Connect through SOCKS5 proxy
@@ -288,7 +288,7 @@ Masternode options:
 
   -masternodeaddr=<n>
        Set external address:port to get to this masternode (example:
-       128.127.106.235:41112)
+       128.127.106.235:32222)
 
 Obfuscation options:
 
