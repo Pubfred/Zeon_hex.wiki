@@ -149,7 +149,7 @@ The following should appear:
 }
 
 – Back in the VPS (remote wallet), start the masternode
-./xdna-cli startmasternode local false
+./zeon-cli startmasternode local false
 
 – A message “masternode successfully started” should appear
 
