@@ -76,7 +76,7 @@ From your home directory, download the latest version from the GitHub repository
 https://github.com/Pubfred/Zeon_hex/releases
 
 Unzip and extract (use correct file name here):
-tar -zxvf zeon_ubuntu18.04-daemon.tar.gz
+tar -xvf zeon_ubuntu18.04-daemon.tar.gz
 Go to your ZEON directory:
 cd ~/ZEON
 Note: If this is the first time running the wallet in the VPS, you’ll need to attempt to start the wallet
