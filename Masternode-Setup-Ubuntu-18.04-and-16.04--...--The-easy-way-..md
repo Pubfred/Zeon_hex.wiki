@@ -43,5 +43,4 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 ```
  **bold**
 
-### GitLab Purple Heading
-{: .gitlab-purple}
+- ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`
