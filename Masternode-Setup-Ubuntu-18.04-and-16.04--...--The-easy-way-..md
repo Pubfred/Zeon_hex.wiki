@@ -28,7 +28,7 @@ You will get this :
 Requirements for ZEON masternode:
 1,000/3,000/5,000 ZEON
 
-Download, unzip , launch and synchronise ZEON QT wallet on your local PC.
+Download, unzip , launch and let synchronise ZEON QT wallet on your local PC.
 
 For Windows 64 bit  
 https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x64-daemon_qt_64.zip
