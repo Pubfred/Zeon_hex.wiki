@@ -52,12 +52,12 @@ Send   1,000/3,000/5,000  to the above address
 
 In Tools ---> Console type :
 
-masternode outputs   (This is the **TxId**  and the **TxIdx** )
+masternode outputs   (This is the **txhash**  and the **outputidx** )
 
 In Tools  ---->  Open Masternode Configuration File : 
 put the line with your values from VPS setup : 
 
-**Alice**      **IP**:32222      **Masternode_Private_Key**     **TxId**     **TxIdx**
+**Alice**      **IP**:32222      **Masternode_Private_Key**     **txhash**     **outputidx**
 
 Restart wallet  and then : 
 
