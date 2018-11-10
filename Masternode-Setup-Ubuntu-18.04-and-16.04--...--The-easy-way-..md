@@ -52,9 +52,20 @@ Send   1,000/3,000/5,000  to the above address
 
 In Tools ---> Console type :
 
-masternode outputs   (This is the TxId  and the TxIdx )
+masternode outputs   (This is the **TxId**  and the **TxIdx** )
 
 In Tools  ---->  Open Masternode Configuration File : 
+put the line with your values from VPS setup : 
+
+**Alice**   **IP**:32222  genkey  **TxId**  **TxIdx**
+
+Restart wallet  and then : 
+
+In Tools ---> Console
+
+startmasternode alias false **Alice** 
+
+
 
 
 
