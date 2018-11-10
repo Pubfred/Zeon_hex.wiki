@@ -66,9 +66,13 @@ In Tools ---> Console
 startmasternode alias false **Alice** 
 
 
+### Back To VPS 
 
+Type  nodemon.sh 
 
+A message “masternode successfully started” should appear
 
+Crtl C   to exit nodemon 
 
+# Congratulations! You have successfully created your masternode!
 
-**To be continued**
