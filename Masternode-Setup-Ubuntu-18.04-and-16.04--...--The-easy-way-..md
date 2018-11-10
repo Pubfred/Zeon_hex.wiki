@@ -37,8 +37,8 @@ For Windows 32 bit
 https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-daemon_qt_32.zip
 
 
+
 To be continued ....
-
-
+<span style="color:blue">some *blue* text</span>
 
 
