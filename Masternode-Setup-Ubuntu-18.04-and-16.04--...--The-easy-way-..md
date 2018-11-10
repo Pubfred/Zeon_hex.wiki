@@ -17,7 +17,7 @@ cd Zeon_Master_setup
 bash Zeon_Master_setup.sh
 
 
-![Screenshot](../blob/master/png/Mas_setup_1.png)
+![Screenshot](https://github.com/Pubfred/Zeon_hex/blob/master/png/Mas_setup_1.png)
 
 ## Setup Your Windows Qt wallet 
 
