@@ -1,3 +1,7 @@
+
+Let's say my Masternode name will be  **Alice**
+
+
 A main PC – it will run the control wallet, hold your ZEON and can be turned on and off 
 without affecting the masternode. 
 
@@ -35,6 +39,25 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x64-
 
 For Windows 32 bit  
 https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-daemon_qt_32.zip
+
+
+In Tools ---> Console type : 
+
+getaccountaddress   **Alice**    (This is the ZEON address here to send 1,000/3,000/5,000 ZEON )
+
+In Send --->  Send to
+
+Send   1,000/3,000/5,000  to the above address 
+
+
+In Tools ---> Console type :
+
+masternode outputs   (This is the TxId  and the TxIdx )
+
+In Tools  ---->  Open Masternode Configuration File : 
+
+
+
 
 
 **To be continued**
