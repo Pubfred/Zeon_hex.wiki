@@ -38,20 +38,8 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 
 
 
-To be continued ....
-'<span style="color:blue">some *This is Blue italic.* text</span>'
-
-```js
-  import { Component } from '@angular/core';
-  import { MovieService } from './services/movie.service';
-
-  @Component({
-    selector: 'app-root',
-    templateUrl: './app.component.html',
-    styleUrls: ['./app.component.css'],
-    providers: [ MovieService ]
-  })
-  export class AppComponent {
-    title = 'app works!';
-  }
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
 ```
++ To be continued ....
