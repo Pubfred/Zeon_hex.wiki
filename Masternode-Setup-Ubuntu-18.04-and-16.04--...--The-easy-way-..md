@@ -39,7 +39,6 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 
 
 ```diff
-+ this text is highlighted in green
-- this text is highlighted in red
-```
 + To be continued ....
+```
+ 
