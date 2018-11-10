@@ -11,7 +11,9 @@ to need a different IP for each masternode)
 
 Login to your Vps ... 
 git clone https://github.com/Pubfred/Zeon_Master_setup.git
+
 cd Zeon_Master_setup
+
 bash Zeon_Master_setup.sh
 
 
