@@ -38,9 +38,4 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 
 
 
-```diff
-+ To be continued ....
-```
- **bold**
-
-<font color="red">This is some text!</font>
+<span style="color: red; text-decoration: line-through;">Texte à corriger</span>
