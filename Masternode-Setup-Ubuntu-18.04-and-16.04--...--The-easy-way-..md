@@ -10,8 +10,11 @@ to need a different IP for each masternode)
 ## Setup VPS Ubuntu 16.04 or 18.04
 
 Login to your Vps ... 
+
 git clone https://github.com/Pubfred/Zeon_Master_setup.git
+
 cd Zeon_Master_setup
+
 bash Zeon_Master_setup.sh
 
 You will get this :
