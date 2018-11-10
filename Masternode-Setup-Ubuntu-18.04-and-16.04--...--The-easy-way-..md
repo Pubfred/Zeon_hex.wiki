@@ -41,4 +41,6 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 ```diff
 + To be continued ....
 ```
- 
+ **bold**
+My text in an purple box.
+{: .alert .alert-gitlab-purple}
