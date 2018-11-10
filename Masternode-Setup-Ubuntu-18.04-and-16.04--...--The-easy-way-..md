@@ -57,7 +57,7 @@ masternode outputs   (This is the **TxId**  and the **TxIdx** )
 In Tools  ---->  Open Masternode Configuration File : 
 put the line with your values from VPS setup : 
 
-**Alice**   **IP**:32222  genkey  **TxId**  **TxIdx**
+**Alice**   **IP**:32222  **Masternode_Private_Key ** **TxId**  **TxIdx**
 
 Restart wallet  and then : 
 
