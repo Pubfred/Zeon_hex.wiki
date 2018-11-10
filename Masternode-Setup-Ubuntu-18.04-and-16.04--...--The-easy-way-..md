@@ -17,6 +17,8 @@ cd Zeon_Master_setup
 bash Zeon_Master_setup.sh
 
 
+![Screenshot](png/Mas_setup_1.png)
+
 ## Setup Your Windows Qt wallet 
 
 Requirements for ZEON masternode:
