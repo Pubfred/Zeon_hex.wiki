@@ -37,6 +37,4 @@ For Windows 32 bit
 https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-daemon_qt_32.zip
 
 
-<pre style="color: red">Ce texte est '''préformaté''' avec
-un style et les ''balises'' 
-'''''ne sont pas''''' effectives</pre>
+**To be continued **.... 
