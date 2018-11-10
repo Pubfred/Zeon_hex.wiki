@@ -43,4 +43,4 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 ```
  **bold**
 
-- ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`
+<font color="red">This is some text!</font>
