@@ -39,6 +39,6 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 
 
 To be continued ....
-<span style="color:blue">some *This is Blue italic.* text</span>
+'<span style="color:blue">some *This is Blue italic.* text</span>'
 
 
