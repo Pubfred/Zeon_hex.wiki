@@ -131,3 +131,4 @@ Please let me know in a mail or the Slack-group (see below). We'll solve it toge
 I tried to make this tutorial correct and complete. But to make it the best masternode installation guide of all, I will need your suggestions and feedback. So if you find any errors or have suggestions to make it better, please let me know!
 
 
+https://m.do.co/c/d4c328b5e30a
