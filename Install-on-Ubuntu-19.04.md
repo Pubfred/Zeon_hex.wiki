@@ -1,6 +1,6 @@
 ## Let's Go ...
 
-You have already installed 2 Masternodes , right ? 
+ To install Zeon on Ubuntu 19.04 you need ....
 
 # 1 : Type this commands (one at a time )
 
