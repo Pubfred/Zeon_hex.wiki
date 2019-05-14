@@ -4,11 +4,11 @@ You have already installed 2 Masternodes , right ?
 
 # 1 : Type this commands (one at a time )
 
-      sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
+    sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
 
-sudo apt-get install libboost-all-dev
+    sudo apt-get install libboost-all-dev
 
-sudo apt-get install software-properties-common
+    sudo apt-get install software-properties-common
 
 sudo apt-get install libminiupnpc-dev
 
