@@ -2,7 +2,7 @@
 
  To install Zeon on Ubuntu 19.04 you need ....
 
-# 1 : Type this commands (one at a time )
+#   Type this commands (one at a time )
 
     sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
 
