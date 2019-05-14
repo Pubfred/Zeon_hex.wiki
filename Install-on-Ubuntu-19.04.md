@@ -1,8 +1,10 @@
-To install on Ubuntu 19.04 you need : 
+## Let's Go ...
 
-# Install :
+You have already installed 2 Masternodes , right ? 
 
-sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
+# 1 : Type this commands (one at a time )
+
+      sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
 
 sudo apt-get install libboost-all-dev
 
