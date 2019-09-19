@@ -5,12 +5,10 @@ Result:
 2. threshold (numeric) If enabled on, returns autocombine threshold.
 3. frequency (variable) If enabled, returns frequency in blocks, or "nextblock" if one time. If one time already run, "startup" is returned
 
-￼
 getautocombineinfo
 {
   "enabled": "off"
 }
-￼
 
 getautocombineinfo
 {
