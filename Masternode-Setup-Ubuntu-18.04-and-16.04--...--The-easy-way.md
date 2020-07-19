@@ -47,7 +47,7 @@ getaccountaddress   **Alice**    (This is the ZEON address where to send 1,000/3
 
 In Send --->  Send to
 
-Send   1,000/3,000/5,000  to the above address 
+Send   5,000/15,000/25,000  to the above address 
 
 
 In Tools ---> Console type :
