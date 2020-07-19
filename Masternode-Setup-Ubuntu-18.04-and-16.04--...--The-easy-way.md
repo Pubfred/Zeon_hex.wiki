@@ -43,7 +43,7 @@ https://github.com/Pubfred/Zeon_hex/releases/download/v2.1.0.1/zeon_windows-x32-
 
 In Tools ---> Console type : 
 
-getaccountaddress   **Alice**    (This is the ZEON address where to send 1,000/3,000/5,000 ZEON )
+getaccountaddress   **Alice**    (This is the ZEON address where to send 5,000/15,000/25,000 ZEON )
 
 In Send --->  Send to
 
