@@ -30,7 +30,7 @@ You will get this :
 ## Setup Your Windows Qt wallet 
 
 Requirements for ZEON masternode:
-1,000/3,000/5,000 ZEON
+5,000/15,000/25,000 ZEON
 
 Download, unzip , launch and let synchronise ZEON QT wallet on your local PC.
 
